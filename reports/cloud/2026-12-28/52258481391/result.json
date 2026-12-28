@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "started_at": 1798447173.984891,
+  "base_commit": "949107cdf7d2d0619fde3b3532f0484c366fb31a",
+  "run_id": "52258481391",
+  "initial_selected": {
+    "csv_row": 10,
+    "name": "MiniMax-AI/skills",
+    "approx_stars": "12600",
+    "repository": "https://github.com/MiniMax-AI/skills",
+    "screening": "accepted user curation; no fresh equivalence search",
+    "audience": "software developers only",
+    "progress": {
+      "status": "in-progress",
+      "source_repository": "https://github.com/MiniMax-AI/skills",
+      "reason": "GitHub HTTP 403: GET /repos/MiniMax-AI/skills"
+    }
+  },
+  "selected": {
+    "csv_row": 10,
+    "name": "MiniMax-AI/skills",
+    "approx_stars": "12600",
+    "repository": "https://github.com/MiniMax-AI/skills",
+    "screening": "accepted user curation; no fresh equivalence search",
+    "audience": "software developers only",
+    "progress": {
+      "status": "in-progress",
+      "source_repository": "https://github.com/MiniMax-AI/skills",
+      "reason": "GitHub HTTP 403: GET /repos/MiniMax-AI/skills"
+    }
+  },
+  "skipped_sources": [],
+  "status": "intervention",
+  "checks": [],
+  "reason": "GitHub HTTP 403: GET /repos/MiniMax-AI/skills"
+}
