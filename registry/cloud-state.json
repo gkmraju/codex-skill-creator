@@ -385,6 +385,11 @@
       "run_id": "53115074330",
       "status": "intervention",
       "report": "reports/cloud/2027-01-01/53115074330/run.json"
+    },
+    "2027-01-02": {
+      "run_id": "53270509951",
+      "status": "intervention",
+      "report": "reports/cloud/2027-01-02/53270509951/run.json"
     }
   }
 }
